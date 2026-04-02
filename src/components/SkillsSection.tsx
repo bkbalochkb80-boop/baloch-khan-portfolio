@@ -62,7 +62,7 @@ const SkillsSection = () => {
     <section id="skills" className="py-24 px-6" ref={ref}>
       <div className="max-w-6xl mx-auto">
         <h2 className="scroll-reveal font-display text-4xl sm:text-5xl font-bold text-center mb-16">
-          My <span className="text-gold">Skills</span>
+          My <span className="text-primary">Skills</span>
         </h2>
         <div className="grid md:grid-cols-2 gap-8">
           {categories.map(({ title, skills }) => (
@@ -73,11 +73,11 @@ const SkillsSection = () => {
                   <div key={name}>
                     <div className="flex justify-between mb-1">
                       <span className="font-body text-sm text-foreground/70">{name}</span>
-                      <span className="font-body text-sm text-gold">{pct}%</span>
+                      <span className="font-body text-sm text-primary">{pct}%</span>
                     </div>
-                    <div className="w-full h-1.5 rounded-full bg-foreground/5">
+                    <div className="w-full h-1.5 rounded-full bg-foreground/10">
                       <div
-                        className="skill-bar-fill h-full rounded-full bg-gradient-to-r from-gold/70 to-gold"
+                        className="skill-bar-fill h-full rounded-full bg-gradient-to-r from-primary/70 to-primary"
                         data-pct={pct}
                       />
                     </div>

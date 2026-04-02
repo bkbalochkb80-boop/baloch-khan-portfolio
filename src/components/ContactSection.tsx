@@ -14,7 +14,7 @@ const ContactSection = () => {
     <section id="contact" className="py-24 px-6">
       <div className="max-w-4xl mx-auto">
         <h2 className="scroll-reveal font-display text-4xl sm:text-5xl font-bold text-center mb-4">
-          Let's Build Something <span className="text-gold">Together</span>
+          Let's Build Something <span className="text-primary">Together</span>
         </h2>
         <p className="scroll-reveal text-center font-body text-foreground/40 mb-16">
           Reach out for collaborations, freelance projects, or just to say hello.
@@ -29,7 +29,7 @@ const ContactSection = () => {
               rel="noopener noreferrer"
               className="glass-card rounded-xl p-5 text-center card-hover group"
             >
-              <div className="w-10 h-10 rounded-full bg-gold/10 flex items-center justify-center mx-auto mb-3 text-gold group-hover:bg-gold/20 transition-colors">
+              <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-3 text-primary group-hover:bg-primary/20 transition-colors">
                 {icon}
               </div>
               <div className="font-body text-sm font-semibold text-foreground mb-1">{label}</div>
@@ -53,7 +53,7 @@ const ContactSection = () => {
               value={form.name}
               onChange={(e) => setForm({ ...form, name: e.target.value })}
               required
-              className="w-full px-4 py-3 rounded-lg bg-foreground/5 border border-gold/10 font-body text-sm text-foreground placeholder:text-foreground/30 focus:outline-none focus:border-gold/40 transition-colors"
+              className="w-full px-4 py-3 rounded-lg bg-foreground/5 border border-primary/10 font-body text-sm text-foreground placeholder:text-foreground/30 focus:outline-none focus:border-primary/40 transition-colors"
             />
             <input
               type="email"
@@ -61,7 +61,7 @@ const ContactSection = () => {
               value={form.email}
               onChange={(e) => setForm({ ...form, email: e.target.value })}
               required
-              className="w-full px-4 py-3 rounded-lg bg-foreground/5 border border-gold/10 font-body text-sm text-foreground placeholder:text-foreground/30 focus:outline-none focus:border-gold/40 transition-colors"
+              className="w-full px-4 py-3 rounded-lg bg-foreground/5 border border-primary/10 font-body text-sm text-foreground placeholder:text-foreground/30 focus:outline-none focus:border-primary/40 transition-colors"
             />
           </div>
           <textarea
@@ -70,23 +70,23 @@ const ContactSection = () => {
             value={form.message}
             onChange={(e) => setForm({ ...form, message: e.target.value })}
             required
-            className="w-full px-4 py-3 rounded-lg bg-foreground/5 border border-gold/10 font-body text-sm text-foreground placeholder:text-foreground/30 focus:outline-none focus:border-gold/40 transition-colors resize-none"
+            className="w-full px-4 py-3 rounded-lg bg-foreground/5 border border-primary/10 font-body text-sm text-foreground placeholder:text-foreground/30 focus:outline-none focus:border-primary/40 transition-colors resize-none"
           />
           <button
             type="submit"
-            className="btn-ripple w-full py-3 rounded-lg bg-gold text-background font-body text-sm tracking-wider uppercase font-semibold hover:bg-gold/90 transition-colors"
+            className="btn-ripple w-full py-3 rounded-lg bg-primary text-primary-foreground font-body text-sm tracking-wider uppercase font-semibold hover:bg-primary/90 transition-colors"
           >
             Send Message
           </button>
         </form>
 
         <p className="scroll-reveal text-center font-body text-sm text-foreground/30 mt-8">
-          Also find me on <span className="text-gold">Fiverr</span> & <span className="text-gold">Upwork</span> for freelance projects.
+          Also find me on <span className="text-primary">Fiverr</span> & <span className="text-primary">Upwork</span> for freelance projects.
         </p>
       </div>
 
       {/* Footer */}
-      <div className="border-t border-gold/10 mt-20 pt-8 text-center">
+      <div className="border-t border-primary/10 mt-20 pt-8 text-center">
         <p className="font-body text-sm text-foreground/30">
           © 2025 Baloch Khan KB — Crafted with passion.
         </p>

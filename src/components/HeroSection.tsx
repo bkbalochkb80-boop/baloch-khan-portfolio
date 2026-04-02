@@ -53,10 +53,9 @@ const HeroSection = () => {
         if (p.y > h) p.y = 0;
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(201,168,76,${p.o})`;
+        ctx.fillStyle = `rgba(45,106,79,${p.o})`;
         ctx.fill();
       }
-      // Draw lines
       for (let i = 0; i < particles.length; i++) {
         for (let j = i + 1; j < particles.length; j++) {
           const dx = particles[i].x - particles[j].x;
@@ -66,7 +65,7 @@ const HeroSection = () => {
             ctx.beginPath();
             ctx.moveTo(particles[i].x, particles[i].y);
             ctx.lineTo(particles[j].x, particles[j].y);
-            ctx.strokeStyle = `rgba(201,168,76,${0.08 * (1 - dist / 120)})`;
+            ctx.strokeStyle = `rgba(45,106,79,${0.1 * (1 - dist / 120)})`;
             ctx.stroke();
           }
         }
@@ -102,17 +101,17 @@ const HeroSection = () => {
             href={href}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-foreground/60 hover:text-gold hover:border-gold/50 transition-all duration-300"
+            className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-foreground/60 hover:text-primary hover:border-primary/50 transition-all duration-300"
           >
             {icon}
           </a>
         ))}
-        <div className="w-px h-20 bg-gold/20 mx-auto" />
+        <div className="w-px h-20 bg-primary/20 mx-auto" />
       </div>
 
       <div className="relative z-10 text-center px-6 max-w-4xl">
         <h1 className="font-display text-5xl sm:text-7xl md:text-8xl font-bold text-foreground tracking-wide mb-6 leading-tight">
-          Baloch Khan <span className="text-gold">KB</span>
+          Baloch Khan <span className="text-primary">KB</span>
         </h1>
         <p className="font-body text-lg sm:text-xl text-foreground/60 max-w-2xl mx-auto mb-10 min-h-[2em]">
           <span className="typewriter-cursor pr-1">{tagline}</span>
@@ -121,13 +120,14 @@ const HeroSection = () => {
           <a
             href="#projects"
             onClick={(e) => { e.preventDefault(); document.querySelector("#projects")?.scrollIntoView({ behavior: "smooth" }); }}
-            className="btn-ripple px-8 py-3 rounded-lg border border-gold text-gold font-body text-sm tracking-wider uppercase hover:bg-gold/10 transition-colors"
+            className="btn-ripple px-8 py-3 rounded-lg border border-primary text-primary font-body text-sm tracking-wider uppercase hover:bg-primary/10 transition-colors"
           >
             View My Work
           </a>
           <a
-            href="#"
-            className="btn-ripple px-8 py-3 rounded-lg bg-gold text-background font-body text-sm tracking-wider uppercase hover:bg-gold/90 transition-colors font-semibold"
+            href="/Baloch_CV.pdf"
+            download
+            className="btn-ripple px-8 py-3 rounded-lg bg-primary text-primary-foreground font-body text-sm tracking-wider uppercase hover:bg-primary/90 transition-colors font-semibold"
           >
             Download Resume
           </a>

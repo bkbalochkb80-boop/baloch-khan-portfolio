@@ -47,12 +47,12 @@ const Navbar = () => {
       <nav
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           scrolled
-            ? "bg-[rgba(13,31,23,0.92)] backdrop-blur-[10px] border-b border-gold/30"
+            ? "bg-background/95 backdrop-blur-[10px] border-b border-primary/20 shadow-sm"
             : "bg-transparent border-b border-transparent"
         }`}
       >
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-          <a href="#hero" onClick={() => handleClick("#hero")} className="font-display text-2xl font-bold text-gold tracking-wider">
+          <a href="#hero" onClick={() => handleClick("#hero")} className="font-display text-2xl font-bold text-primary tracking-wider">
             BK
           </a>
           <div className="hidden md:flex gap-8">
@@ -61,7 +61,7 @@ const Navbar = () => {
                 key={href}
                 onClick={() => handleClick(href)}
                 className={`nav-link-anim text-sm font-body tracking-wide transition-colors ${
-                  active === href.slice(1) ? "text-gold active" : "text-foreground/70 hover:text-foreground"
+                  active === href.slice(1) ? "text-primary active" : "text-foreground/70 hover:text-foreground"
                 }`}
               >
                 {label}
@@ -88,7 +88,7 @@ const Navbar = () => {
             key={href}
             onClick={() => handleClick(href)}
             className={`font-display text-3xl tracking-wider transition-colors ${
-              active === href.slice(1) ? "text-gold" : "text-foreground/60 hover:text-foreground"
+              active === href.slice(1) ? "text-primary" : "text-foreground/60 hover:text-foreground"
             }`}
           >
             {label}

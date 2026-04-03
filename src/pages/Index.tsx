@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import CustomCursor from "@/components/CustomCursor";
+import FloatingTechObjects from "@/components/FloatingTechObjects";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";

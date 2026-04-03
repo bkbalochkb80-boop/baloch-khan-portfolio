@@ -137,8 +137,8 @@ body::before {
 }
 .card-hover:hover {
   transform: translateY(-6px);
-  box-shadow: 0 8px 32px hsl(153 30% 27% / 0.15);
-  border-color: hsl(153 30% 27% / 0.5);
+  box-shadow: 0 8px 32px hsl(42 52% 54% / 0.15);
+  border-color: hsl(42 52% 54% / 0.5);
 }
 
 /* Button ripple */

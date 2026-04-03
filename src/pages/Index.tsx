@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import CustomCursor from "@/components/CustomCursor";
 import FloatingTechObjects from "@/components/FloatingTechObjects";
+import Floating3DScene from "@/components/Floating3DScene";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
@@ -34,6 +35,7 @@ const Index = () => {
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
       <CustomCursor />
       <FloatingTechObjects />
+      <Floating3DScene />
       <Navbar />
       <HeroSection />
       <AboutSection />

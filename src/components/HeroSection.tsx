@@ -53,7 +53,7 @@ const HeroSection = () => {
         if (p.y > h) p.y = 0;
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(45,106,79,${p.o})`;
+        ctx.fillStyle = `rgba(201,168,76,${p.o})`;
         ctx.fill();
       }
       for (let i = 0; i < particles.length; i++) {

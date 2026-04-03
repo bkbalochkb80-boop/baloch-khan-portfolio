@@ -150,7 +150,7 @@ body::before {
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle, hsl(153 30% 27% / 0.2) 10%, transparent 70%);
+  background: radial-gradient(circle, hsl(42 52% 54% / 0.2) 10%, transparent 70%);
   transform: scale(0);
   opacity: 0;
   transition: transform 0.5s, opacity 0.5s;

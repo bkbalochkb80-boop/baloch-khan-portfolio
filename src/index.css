@@ -194,8 +194,8 @@ body::before {
 
 /* Glass card - now for beige theme */
 .glass-card {
-  background: hsl(150 33% 8% / 0.05);
-  border: 1px solid hsl(153 30% 27% / 0.2);
+  background: hsl(38 30% 93% / 0.04);
+  border: 1px solid hsl(42 52% 54% / 0.25);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }

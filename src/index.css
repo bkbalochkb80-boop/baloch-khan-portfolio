@@ -212,11 +212,11 @@ html {
 
 /* Typewriter cursor blink */
 @keyframes blink-caret {
-  0%, 100% { border-color: hsl(153 30% 27%); }
+  0%, 100% { border-color: hsl(42 52% 54%); }
   50% { border-color: transparent; }
 }
 .typewriter-cursor {
-  border-right: 2px solid hsl(153 30% 27%);
+  border-right: 2px solid hsl(42 52% 54%);
   animation: blink-caret 0.8s step-end infinite;
 }
 

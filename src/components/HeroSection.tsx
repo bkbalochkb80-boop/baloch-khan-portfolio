@@ -53,7 +53,7 @@ const HeroSection = () => {
         if (p.y > h) p.y = 0;
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(45,106,79,${p.o})`;
+        ctx.fillStyle = `rgba(201,168,76,${p.o})`;
         ctx.fill();
       }
       for (let i = 0; i < particles.length; i++) {
@@ -65,7 +65,7 @@ const HeroSection = () => {
             ctx.beginPath();
             ctx.moveTo(particles[i].x, particles[i].y);
             ctx.lineTo(particles[j].x, particles[j].y);
-            ctx.strokeStyle = `rgba(45,106,79,${0.1 * (1 - dist / 120)})`;
+            ctx.strokeStyle = `rgba(201,168,76,${0.1 * (1 - dist / 120)})`;
             ctx.stroke();
           }
         }

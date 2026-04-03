@@ -65,7 +65,7 @@ const HeroSection = () => {
             ctx.beginPath();
             ctx.moveTo(particles[i].x, particles[i].y);
             ctx.lineTo(particles[j].x, particles[j].y);
-            ctx.strokeStyle = `rgba(45,106,79,${0.1 * (1 - dist / 120)})`;
+            ctx.strokeStyle = `rgba(201,168,76,${0.1 * (1 - dist / 120)})`;
             ctx.stroke();
           }
         }

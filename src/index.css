@@ -78,20 +78,19 @@ body::before {
 .custom-cursor {
   width: 12px;
   height: 12px;
-  background: hsl(153 30% 27%);
+  background: hsl(42 52% 54%);
   border-radius: 50%;
   position: fixed;
   pointer-events: none;
   z-index: 99999;
   transition: transform 0.15s ease-out;
-  box-shadow: 0 0 20px hsl(153 30% 27% / 0.5), 0 0 40px hsl(153 30% 27% / 0.2);
-  mix-blend-mode: multiply;
+  box-shadow: 0 0 20px hsl(42 52% 54% / 0.5), 0 0 40px hsl(42 52% 54% / 0.2);
 }
 
 .custom-cursor-trail {
   width: 32px;
   height: 32px;
-  border: 1px solid hsl(153 30% 27% / 0.3);
+  border: 1px solid hsl(42 52% 54% / 0.3);
   border-radius: 50%;
   position: fixed;
   pointer-events: none;

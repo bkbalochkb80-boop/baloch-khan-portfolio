@@ -359,89 +359,64 @@ const CursorLight = () => {
 };
 
 /* ── Main scene ── */
+const SceneContent = () => (
+  <>
+    <MouseTracker />
+    <ambientLight intensity={0.4} />
+    <directionalLight position={[5, 5, 5]} intensity={0.5} color="#C9A84C" />
+    <CursorLight />
+
+    {/* Keep ~15 objects max to avoid WebGL context loss */}
+    <CodeBracket position={[-5, 3, -2]} color="#C9A84C" />
+    <CodeBracket position={[5.5, -2.5, -3]} color="#2D5A3D" />
+
+    <NeuralNode position={[4, 3.5, -1]} />
+    <NeuralNode position={[-4.5, -3, -2]} />
+
+    <DataBlob position={[-3, -1.5, -4]} />
+    <DataBlob position={[3.5, 1, -3]} />
+
+    <GearShape position={[-6, 1, -2]} />
+    <GearShape position={[6, -1, -1]} />
+
+    <Chip position={[0, 4, -3]} />
+
+    <Diamond position={[0, 2, -2]} />
+    <Diamond position={[-4, -1, -3]} />
+
+    <AtomModel position={[-3.5, 4, -3]} />
+
+    <Tetra position={[3, -2, -2]} />
+    <Tetra position={[-5.5, 4.5, -4]} />
+
+    <OrbitParticles />
+  </>
+);
+
 const Floating3DScene = () => {
+  const [hasError, setHasError] = useState(false);
+
+  const onCreated = useCallback((state: any) => {
+    const gl = state.gl as THREE.WebGLRenderer;
+    const canvas = gl.domElement;
+    canvas.addEventListener("webglcontextlost", (e: Event) => {
+      e.preventDefault();
+      setHasError(true);
+    });
+  }, []);
+
+  if (hasError) return null;
+
   return (
     <div className="fixed inset-0 pointer-events-none z-[2]" aria-hidden="true">
       <Canvas
         camera={{ position: [0, 0, 10], fov: 50 }}
-        dpr={[1, 1.5]}
-        gl={{ antialias: true, alpha: true }}
+        dpr={[1, 1]}
+        gl={{ antialias: false, alpha: true, powerPreference: "low-power" }}
         style={{ pointerEvents: "none" }}
+        onCreated={onCreated}
       >
-        <MouseTracker />
-        <ambientLight intensity={0.3} />
-        <directionalLight position={[5, 5, 5]} intensity={0.5} color="#C9A84C" />
-        <pointLight position={[-5, -3, 3]} intensity={0.3} color="#2D5A3D" />
-        <CursorLight />
-
-        {/* Code brackets */}
-        <CodeBracket position={[-5, 3, -2]} color="#C9A84C" />
-        <CodeBracket position={[5.5, -2.5, -3]} color="#2D5A3D" />
-        <CodeBracket position={[3, 4.5, -4]} color="#C9A84C" />
-
-        {/* Neural nodes */}
-        <NeuralNode position={[4, 3.5, -1]} />
-        <NeuralNode position={[-4.5, -3, -2]} />
-        <NeuralNode position={[-6, 2, -3]} scale={0.35} />
-
-        {/* Data blobs */}
-        <DataBlob position={[-3, -1.5, -4]} />
-        <DataBlob position={[3.5, 1, -3]} />
-        <DataBlob position={[6, 3, -5]} color="#C9A84C" scale={0.3} />
-
-        {/* Gears */}
-        <GearShape position={[-6, 1, -2]} />
-        <GearShape position={[6, -1, -1]} />
-        <GearShape position={[-2, 4.5, -3]} scale={0.2} />
-
-        {/* Chips */}
-        <Chip position={[0, 4, -3]} />
-        <Chip position={[-2, -4, -2]} />
-        <Chip position={[5, -4, -4]} />
-
-        {/* Loading rings */}
-        <LoadingRing position={[5, 0.5, -4]} />
-        <LoadingRing position={[-5.5, -2, -3]} />
-
-        {/* Terminal cursors */}
-        <TerminalCursor position={[2, -3.5, -1]} />
-        <TerminalCursor position={[-3, 2.5, -2]} />
-        <TerminalCursor position={[6.5, 2, -2]} />
-
-        {/* NEW: DNA helix */}
-        <DNAHelix position={[-5, 0, -3]} />
-        <DNAHelix position={[4, -3, -4]} />
-
-        {/* NEW: Atom models */}
-        <AtomModel position={[0, -3, -2]} />
-        <AtomModel position={[-3.5, 4, -3]} />
-        <AtomModel position={[6, 1.5, -2]} />
-
-        {/* NEW: Cube matrices */}
-        <CubeMatrix position={[-6, -4, -3]} />
-        <CubeMatrix position={[2, 4.5, -2]} />
-
-        {/* NEW: Diamonds */}
-        <Diamond position={[0, 2, -2]} />
-        <Diamond position={[-4, -1, -3]} />
-        <Diamond position={[5, 4, -3]} />
-
-        {/* NEW: Hash symbols */}
-        <HashSymbol position={[-1.5, -3.5, -1]} />
-        <HashSymbol position={[4.5, -1.5, -2]} />
-        <HashSymbol position={[-6.5, 3.5, -2]} />
-
-        {/* NEW: Pulse rings */}
-        <PulseRing position={[1, 3, -3]} />
-        <PulseRing position={[-4, -4.5, -2]} />
-        <PulseRing position={[6.5, -3, -3]} />
-
-        {/* NEW: Tetrahedrons */}
-        <Tetra position={[3, -2, -2]} />
-        <Tetra position={[-5.5, 4.5, -4]} />
-        <Tetra position={[1.5, -5, -3]} />
-
-        <OrbitParticles />
+        <SceneContent />
       </Canvas>
     </div>
   );

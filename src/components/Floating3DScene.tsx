@@ -319,7 +319,7 @@ const Tetra = ({ position }: { position: [number, number, number] }) => {
 /* ── Orbiting particles ── */
 const OrbitParticles = () => {
   const ref = useRef<THREE.Points>(null!);
-  const count = 350;
+  const count = 150;
   const positions = useMemo(() => {
     const arr = new Float32Array(count * 3);
     for (let i = 0; i < count; i++) {
